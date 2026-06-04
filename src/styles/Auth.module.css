@@ -1,0 +1,58 @@
+.wrap {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 0 16px;
+}
+
+.card {
+  padding: 32px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  margin: 0 0 22px;
+  font-size: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.label {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.error {
+  margin-top: 4px;
+  background: color-mix(in srgb, var(--error) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--error) 50%, transparent);
+  color: var(--error);
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.foot {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.foot a {
+  color: var(--accent);
+}
+
+.submit {
+  width: 100%;
+  margin-top: 6px;
+}
